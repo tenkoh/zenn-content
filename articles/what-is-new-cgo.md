@@ -83,12 +83,14 @@ func Random() int {
 ```mermaid
 flowchart LR
     DATA["データ<br/>（入力・出力・中間生成物）"]
-    subgraph ACTOR["操作主体（処理を実行するツール）"]
-        OP(["操作<br/>（データに対して行う処理）"])
+    subgraph ACTOR["操作主体（ツール）"]
+        OP(["操作<br/>（データに対する処理）"])
     end
     subgraph DEP["Cツールチェーンに依存する操作主体"]
         OP2(["操作"])
     end
+
+    DATA ~~~ ACTOR ~~~ DEP
 
     style DEP fill:#ffedd5,stroke:#ea580c,color:#9a3412
 ```
