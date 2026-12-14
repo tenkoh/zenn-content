@@ -3,7 +3,7 @@ title: "Go1.28で実験的に導入予定のCツールチェーン不要なcgo�
 emoji: "🔧"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["go", "cgo"]
-published: false
+published: true
 ---
 
 :::message
