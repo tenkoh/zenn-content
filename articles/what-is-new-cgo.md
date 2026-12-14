@@ -92,7 +92,7 @@ flowchart LR
 
     DATA ~~~ ACTOR ~~~ DEP
 
-    style DEP fill:#ffedd5,stroke:#ea580c,color:#9a3412
+    style DEP fill:#ea580c33,stroke:#ea580c
 ```
 
 ```mermaid
@@ -147,9 +147,9 @@ flowchart TD
 
     LINK --> BIN["実行バイナリ"]
 
-    style CC1 fill:#ffedd5,stroke:#ea580c,color:#9a3412
-    style CC2 fill:#ffedd5,stroke:#ea580c,color:#9a3412
-    style LD fill:#ffedd5,stroke:#ea580c,color:#9a3412
+    style CC1 fill:#ea580c33,stroke:#ea580c
+    style CC2 fill:#ea580c33,stroke:#ea580c
+    style LD fill:#ea580c33,stroke:#ea580c
 ```
 
 以下、[cmd/cgoのドキュメント](https://pkg.go.dev/cmd/cgo)の「Implementation details」の記述に沿って、各段階を順に見ていきます。
@@ -332,8 +332,8 @@ flowchart TD
 
     classDef new fill:#dbeafe,stroke:#2563eb,color:#1e40af
     class BIND,EXTRACT,GEN,ASM,RTC,BIN new
-    style AS fill:#dbeafe,stroke:#2563eb,color:#1e40af
-    style LD fill:#dbeafe,stroke:#2563eb,color:#1e40af
+    style AS fill:#2563eb33,stroke:#2563eb
+    style LD fill:#2563eb33,stroke:#2563eb
 ```
 
 前章のまとめで挙げた、Cツールチェーンが必要だった4つの場面は、それぞれ次のように置き換わります。
